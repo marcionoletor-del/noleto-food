@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- White outer gourmet badge ring, strictly centered (offset safe zones) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26c-15.5,0 -28,12.5 -28,28s12.5,28 28,28s28,-12.5 28,-28s-12.5,-28 -28,-28zM54,77c-12.7,0 -23,-10.3 -23,-23s10.3,-23 23,-23s23,10.3 23,23s-10.3,23 -23,23z" />
+    
+    <!-- Gourmet Chef Hat or Serving Platter center icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,36c-5.5,0 -10,4.5 -10,10c0,1 0.2,2 0.5,2.9c-2.1,1.1 -3.5,3.3 -3.5,5.8c0,3.1 2.1,5.6 5,6.2v3.1h16v-3.1c2.9,-0.6 5,-3.1 5,-6.2c0,-2.5 -1.4,-4.7 -3.5,-5.8c0.3,-0.9 0.5,-1.9 0.5,-2.9c0,-5.5 -4.5,-10 -10,-10zM47,66h14v2h-14z" />
+        
+</vector>

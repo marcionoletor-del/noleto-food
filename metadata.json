@@ -1,0 +1,8 @@
+{
+  "name": "Remix: iFood",
+  "description": "Um clone completo do iFood para entregas de comida, mercados e lanches, integrado com banco de dados Room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
